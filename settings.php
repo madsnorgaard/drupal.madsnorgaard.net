@@ -18,7 +18,7 @@ $settings['hash_salt'] = getenv('HASH_SALT');
 $settings['update_free_access'] = false;
 $settings['container_yamls'][] = $app_root . '/' . $site_path . '/services.yml';
 
-$settings['trusted_host_patterns'][] = getenv('TRUSTED_HOSTS');
+$settings['trusted_host_patterns'][] = getenv('TRUSTED_HOSTS') ?: getenv('TRUSTED_HOST_PATTERNS') ?: '^drupal\.madsnorgaard\.net$';
 
 $settings['file_scan_ignore_directories'] = [
   'node_modules',
