@@ -102,6 +102,11 @@ final class SemanticSearchController implements ContainerInjectionInterface {
       throw new BadRequestHttpException('Query parameter "q" cannot exceed 500 characters');
     }
 
+    $keys = self::stripSolrSyntax($query_text);
+    if ($keys === '') {
+      throw new BadRequestHttpException('Query parameter "q" must contain words');
+    }
+
     // 3. Validate limit.
     $limit = (int) $request->query->get('limit', 10);
     $limit = \max(1, \min($limit, 25));
@@ -137,7 +142,7 @@ final class SemanticSearchController implements ContainerInjectionInterface {
         'limit' => $limit,
         'parse_mode' => 'direct',
       ]);
-      $query->keys($query_text);
+      $query->keys($keys);
       // Do NOT bypass access — this endpoint is public.
       $query->addCondition('status', 1);
       $result = $query->execute();
@@ -201,6 +206,19 @@ final class SemanticSearchController implements ContainerInjectionInterface {
     ], $status);
     $response->setMaxAge(0);
     return $response;
+  }
+
+  /**
+   * Removes Lucene query syntax so the public query stays plain text.
+   *
+   * The index is queried in "direct" parse mode, which hands the keys to Solr
+   * unparsed. Without this a visitor can run regex, wildcard and field
+   * queries.
+   */
+  private static function stripSolrSyntax(string $text): string {
+    $text = (string) \preg_replace('#[+\-&|!(){}\[\]^"~*?:/\\\\]+#u', ' ', $text);
+    $text = (string) \preg_replace('/\b(AND|OR|NOT|TO)\b/u', ' ', $text);
+    return \trim((string) \preg_replace('/\s+/u', ' ', $text));
   }
 
 }
