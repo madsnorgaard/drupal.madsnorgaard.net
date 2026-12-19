@@ -6,7 +6,7 @@ dependencies:
     - field.storage.node.body
     - node.type.work_experience
   module:
-    - text
+    - text_with_summary
 _core:
   default_config_hash: 27PcpCWzruxU53DqSLGEJRjxag4r0tprPIY7Itkkdb8
 id: node.work_experience.body

@@ -6,7 +6,7 @@ dependencies:
     - field.storage.node.body
     - node.type.about
   module:
-    - text
+    - text_with_summary
 _core:
   default_config_hash: xMF37V3xk7-pQRosQYe6nq5eYMuW8zC2XwR7ZwGuUN4
 id: node.about.body

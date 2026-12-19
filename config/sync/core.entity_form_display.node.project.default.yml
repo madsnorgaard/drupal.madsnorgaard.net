@@ -18,7 +18,7 @@ dependencies:
     - link
     - media_library
     - path
-    - text
+    - text_with_summary
 _core:
   default_config_hash: dYBa6BNmmfZBeg-dHLdVdmr8y6RzXDHO0uuFb-PN17U
 id: node.project.default
