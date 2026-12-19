@@ -19,6 +19,8 @@ $settings['update_free_access'] = false;
 $settings['container_yamls'][] = $app_root . '/' . $site_path . '/services.yml';
 
 $settings['trusted_host_patterns'][] = getenv('TRUSTED_HOSTS') ?: getenv('TRUSTED_HOST_PATTERNS') ?: '^drupal\.madsnorgaard\.net$';
+// The Nuxt frontend reaches Drupal over the compose network as http://drupal.
+$settings['trusted_host_patterns'][] = '^drupal$';
 
 $settings['file_scan_ignore_directories'] = [
   'node_modules',
