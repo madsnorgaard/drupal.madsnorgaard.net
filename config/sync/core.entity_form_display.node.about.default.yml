@@ -11,6 +11,7 @@ dependencies:
     - field.field.node.about.field_profile_image
     - node.type.about
   module:
+    - content_moderation
     - media_library
     - path
     - text_with_summary
@@ -84,6 +85,11 @@ content:
   path:
     type: path
     weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
     region: content
     settings: {  }
     third_party_settings: {  }
