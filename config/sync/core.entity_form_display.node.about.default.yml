@@ -13,7 +13,7 @@ dependencies:
   module:
     - media_library
     - path
-    - text
+    - text_with_summary
 _core:
   default_config_hash: JiJYFxb7-nvlk5fSKiOTwHaAOb6jpv5WRJ6Kcytnpxs
 id: node.about.default

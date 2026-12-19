@@ -6,7 +6,7 @@ dependencies:
     - field.storage.node.field_description
     - node.type.project
   module:
-    - text
+    - text_with_summary
 _core:
   default_config_hash: rzchjgMFSrjvGJ83zOgcRftERA2RKjZeiE21IlvPrlk
 id: node.project.field_description

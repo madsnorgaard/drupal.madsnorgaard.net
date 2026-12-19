@@ -16,7 +16,7 @@ dependencies:
     - datetime
     - link
     - path
-    - text
+    - text_with_summary
 _core:
   default_config_hash: KrWbFxmafJy2EvNcDmYOhZZMd2ktUuVh910Vxk-RZ_k
 id: node.work_experience.default

@@ -4,7 +4,7 @@ status: true
 dependencies:
   module:
     - node
-    - text
+    - text_with_summary
 _core:
   default_config_hash: DULipH9eogtSGMSsG0Oquvtseio_e19szSFsZAD3DKs
 id: node.field_description
@@ -12,7 +12,7 @@ field_name: field_description
 entity_type: node
 type: text_with_summary
 settings: {  }
-module: text
+module: text_with_summary
 locked: false
 cardinality: 1
 translatable: true
