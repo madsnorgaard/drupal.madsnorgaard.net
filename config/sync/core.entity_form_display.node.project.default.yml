@@ -15,6 +15,7 @@ dependencies:
     - field.field.node.project.field_technologies
     - node.type.project
   module:
+    - content_moderation
     - link
     - media_library
     - path
@@ -119,6 +120,11 @@ content:
   path:
     type: path
     weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
     region: content
     settings: {  }
     third_party_settings: {  }

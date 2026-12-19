@@ -13,6 +13,7 @@ dependencies:
     - field.field.node.article.field_yoast_seo
     - image.style.thumbnail
     - node.type.article
+    - workflows.workflow.ai_content_moderation
   module:
     - comment
     - content_moderation

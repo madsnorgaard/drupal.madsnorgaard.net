@@ -13,6 +13,7 @@ dependencies:
     - field.field.node.work_experience.field_start_date
     - node.type.work_experience
   module:
+    - content_moderation
     - datetime
     - link
     - path
@@ -101,6 +102,11 @@ content:
   path:
     type: path
     weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
     region: content
     settings: {  }
     third_party_settings: {  }
