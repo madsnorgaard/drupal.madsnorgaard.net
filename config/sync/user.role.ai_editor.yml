@@ -6,6 +6,7 @@ dependencies:
     - filter.format.basic_html
     - filter.format.full_html
     - node.type.article
+    - node.type.project
     - taxonomy.vocabulary.tags
     - workflows.workflow.ai_content_moderation
   module:
@@ -25,7 +26,9 @@ permissions:
   - 'create article content'
   - 'create terms in tags'
   - 'edit any article content'
+  - 'edit any project content'
   - 'edit terms in tags'
+  - 'use ai_content_moderation transition archive'
   - 'use ai_content_moderation transition create_draft'
   - 'use ai_content_moderation transition submit_for_review'
   - 'use text format basic_html'

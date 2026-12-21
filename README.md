@@ -131,7 +131,7 @@ Tool API (`drupal/tool`) and Tool Belt define content tools once; MCP Server (`d
 
 Only 16 tools are exposed (`config/sync/mcp_server_tool_bridge.mcp_tool_config.*`): read, list and search entities, create and update entities, and read or change moderation state. There are no delete, field, bundle or user tools. Every call runs as a Drupal user and is checked against that user's permissions.
 
-The `ai_editor` role can create and edit articles and tags, and move articles to draft or in review. It cannot publish, delete, edit other content types or change configuration. Articles go through the `ai_content_moderation` workflow, so new articles are drafts, and edits to a published article become a forward draft while the published revision stays live. The frontend only ever sees published revisions.
+The `ai_editor` role can create articles, edit articles and projects, create and edit tags, and move articles and projects to draft, in review or archived (unpublished). It cannot publish, delete, edit other content types or change configuration. Articles and projects go through the `ai_content_moderation` workflow, so new articles are drafts, edits to published content become a forward draft while the published revision stays live, and once archived only a human can publish it again. The frontend only ever sees published revisions.
 
 ### One-time setup per environment
 
