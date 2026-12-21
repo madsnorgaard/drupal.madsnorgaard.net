@@ -1,0 +1,7 @@
+uuid: b9b71d33-8553-4825-b8ad-80ef107ad398
+langcode: en
+status: true
+dependencies: {  }
+id: entity_bundle_list
+tool_id: 'tool_belt:entity_bundle_list'
+description: null

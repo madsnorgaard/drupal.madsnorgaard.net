@@ -1,0 +1,7 @@
+uuid: 5453c3ac-81a9-47d3-9f86-4ef5e248936a
+langcode: en
+status: true
+dependencies: {  }
+id: entity_metadata
+tool_id: 'tool_belt:entity_metadata'
+description: null

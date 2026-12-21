@@ -1,0 +1,7 @@
+uuid: 2e0f6aa7-ed2b-4f0a-bc3c-72c41dc4ace9
+langcode: en
+status: true
+dependencies: {  }
+id: moderation_state_get
+tool_id: 'tool_belt:moderation_state_get'
+description: null

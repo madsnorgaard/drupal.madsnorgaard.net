@@ -43,6 +43,7 @@ type_settings:
       from:
         - draft
         - in_review
+        - published
       to: draft
       weight: 0
     publish:

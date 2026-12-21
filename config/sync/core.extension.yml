@@ -47,6 +47,8 @@ module:
   layout_discovery: 0
   link: 0
   locale: 0
+  mcp_server: 0
+  mcp_server_tool_bridge: 0
   media: 0
   media_library: 0
   menu_link_content: 0
@@ -78,6 +80,12 @@ module:
   text: 0
   text_with_summary: 0
   token: 0
+  tool: 0
+  tool_belt: 0
+  tool_belt_content: 0
+  tool_belt_content_moderation: 0
+  tool_belt_entity: 0
+  tool_explorer: 0
   toolbar: 0
   tour: 0
   update: 0
