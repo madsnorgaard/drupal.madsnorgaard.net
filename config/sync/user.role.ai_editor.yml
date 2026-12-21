@@ -1,0 +1,38 @@
+uuid: 4122c971-e877-4efe-8757-ff9a3191688d
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.basic_html
+    - filter.format.full_html
+    - node.type.article
+    - node.type.project
+    - taxonomy.vocabulary.tags
+    - workflows.workflow.ai_content_moderation
+  module:
+    - content_moderation
+    - filter
+    - mcp_server
+    - node
+    - system
+    - taxonomy
+id: ai_editor
+label: 'AI editor'
+weight: 4
+is_admin: false
+permissions:
+  - 'access content'
+  - 'access mcp server'
+  - 'create article content'
+  - 'create terms in tags'
+  - 'edit any article content'
+  - 'edit any project content'
+  - 'edit terms in tags'
+  - 'use ai_content_moderation transition archive'
+  - 'use ai_content_moderation transition create_draft'
+  - 'use ai_content_moderation transition submit_for_review'
+  - 'use text format basic_html'
+  - 'use text format full_html'
+  - 'view any unpublished content'
+  - 'view article revisions'
+  - 'view latest version'

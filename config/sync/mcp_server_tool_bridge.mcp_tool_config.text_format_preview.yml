@@ -1,0 +1,7 @@
+uuid: c5dbe40a-8f86-43a9-8d45-dbf9149ba15c
+langcode: en
+status: true
+dependencies: {  }
+id: text_format_preview
+tool_id: 'tool_belt:text_format_preview'
+description: null

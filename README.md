@@ -124,3 +124,37 @@ This command does the following:
 - `--result-file=/opt/drupal/backups/drupal.madsnorgaard.net-$(date +%Y-%m-%d-%H-%M-%S).sql` specifies the output file for the dump. The filename includes the current date and time to ensure that each backup file has a unique name.
 
 After running this command, you can find the backup file in the `data/backups` directory. The backup file will have a `.sql.gz` extension and its name will include the date and time when the backup was created.
+
+## Editing content with an AI assistant (MCP)
+
+Tool API (`drupal/tool`) and Tool Belt define content tools once; MCP Server (`drupal/mcp_server` with `mcp_server_tool_bridge`) offers them to an MCP client such as Claude Code or Claude Desktop.
+
+Only 16 tools are exposed (`config/sync/mcp_server_tool_bridge.mcp_tool_config.*`): read, list and search entities, create and update entities, and read or change moderation state. There are no delete, field, bundle or user tools. Every call runs as a Drupal user and is checked against that user's permissions.
+
+The `ai_editor` role can create articles, edit articles and projects, create and edit tags, and move articles and projects to draft, in review or archived (unpublished). It cannot publish, delete, edit other content types or change configuration. Articles and projects go through the `ai_content_moderation` workflow, so new articles are drafts, edits to published content become a forward draft while the published revision stays live, and once archived only a human can publish it again. The frontend only ever sees published revisions.
+
+### One-time setup per environment
+
+The editor account is content, not configuration, so create it in each environment:
+
+```sh
+ddev drush user:create ai-editor --mail=ai-editor@example.invalid
+ddev drush user:role:add ai_editor ai-editor
+```
+
+It has no known password, so it cannot sign in through the website. Do not block it: the MCP server refuses blocked accounts.
+
+### Connect Claude Code (local, STDIO)
+
+```sh
+claude mcp add drupal-local --scope user -- bash -c 'cd ~/repos/drupal.madsnorgaard.net && ddev drush mcp:server ai-editor'
+```
+
+Then review the drafts at `/admin/content/moderated` and publish them yourself.
+
+### Production
+
+Not enabled for remote clients yet. Two options:
+
+- STDIO over SSH, which opens nothing new: run `drush mcp:server ai-editor` inside the Drupal container through `ssh ... docker exec -i`.
+- The HTTP endpoint at `/mcp` with OAuth (`drupal/mcp_server_oauth` and `simple_oauth`). The `access mcp server` permission gates it and is only granted to `ai_editor`.

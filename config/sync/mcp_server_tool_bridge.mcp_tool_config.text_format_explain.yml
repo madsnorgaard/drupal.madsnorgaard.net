@@ -1,0 +1,7 @@
+uuid: 8a2aadca-575d-48e4-83b1-44cded2228df
+langcode: en
+status: true
+dependencies: {  }
+id: text_format_explain
+tool_id: 'tool_belt:text_format_explain'
+description: null

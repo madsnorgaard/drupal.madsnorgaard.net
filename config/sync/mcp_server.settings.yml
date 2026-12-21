@@ -1,0 +1,13 @@
+_core:
+  default_config_hash: mD9oJR7x_6RXJI5d2dKir52HCigsz9NgepIa_h2s5kg
+langcode: en
+server_name: drupal.madsnorgaard.net
+server_version: 1.0.0
+server_instructions: 'Content backend for madsnorgaard.net, a headless Drupal site read by a Nuxt frontend. Writing posts are nodes of bundle article and portfolio projects are nodes of bundle project; bodies use the full_html text format; tags live in the tags vocabulary (field_tags). Articles and projects go through the ai_content_moderation workflow and only published revisions reach the public site. Create new articles as drafts. To change a published article or project, first move it to draft with moderation_state_set, then edit it with entity_update; the live version stays up until a human publishes the draft. To unpublish, move it to archived. Never try to publish. Write in plain British English, use hyphens rather than em dashes, and do not mention AI in content.'
+pagination_limit: 50
+browser_redirect: ''
+pending:
+  poll_interval_ms: 300
+  sampling_timeout: 25
+  elicitation_timeout: 600
+resource_max_ttl: 300
