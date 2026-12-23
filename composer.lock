@@ -2886,20 +2886,20 @@
         },
         {
             "name": "drupal/jsonapi_extras",
-            "version": "3.28.0",
+            "version": "3.30.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/jsonapi_extras.git",
-                "reference": "8.x-3.28"
+                "reference": "8.x-3.30"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/jsonapi_extras-8.x-3.28.zip",
-                "reference": "8.x-3.28",
-                "shasum": "e46e47c2b0ef268f2080aabf89df3f71f22fc902"
+                "url": "https://ftp.drupal.org/files/projects/jsonapi_extras-8.x-3.30.zip",
+                "reference": "8.x-3.30",
+                "shasum": "b3a6331872d0fa85aee631476f9eaeb748f403ee"
             },
             "require": {
-                "drupal/core": "^9.5 || ^10 || ^11",
+                "drupal/core": "^10.3 || ^11 || ^12",
                 "e0ipso/shaper": "^1",
                 "php": ">=8.1"
             },
@@ -2909,8 +2909,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-3.28",
-                    "datestamp": "1766134430",
+                    "version": "8.x-3.30",
+                    "datestamp": "1797692222",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -2941,7 +2941,11 @@
                 }
             ],
             "description": "JSON:API Extras provides a means to override and provide limited configurations to the default zero-configuration implementation provided by the JSON:API module.",
-            "homepage": "https://www.drupal.org/project/jsonapi_extras",
+            "homepage": "https://classic.drupal.org/project/jsonapi_extras",
+            "keywords": [
+                "Actively maintained",
+                "Decoupled"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/jsonapi_extras"
             }
