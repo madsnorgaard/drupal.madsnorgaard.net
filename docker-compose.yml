@@ -33,6 +33,7 @@ services:
 
 
   drupal:
+    mem_limit: 2g
     container_name: madsnorgaard_drupal
     env_file:
     - .env
@@ -99,7 +100,7 @@ services:
         condition: service_healthy
 
   madsnorgaard_redis:
-    image: library/redis:latest
+    image: library/redis:8
     container_name: madsnorgaard_redis
     volumes:
       - ./data/redis:/data
@@ -118,6 +119,7 @@ services:
         max-size: "50m"
 
   madsnorgaard_solr:
+    mem_limit: 2g
     # Upgraded 8.11.2 -> 9.10.1 as part of the AI content engine epic (#13).
     # Solr 9.6+ is required by search_api_solr_dense_vector. The old
     # ./data/solr volume on VPS2 has an 8.x core that was never wired to
