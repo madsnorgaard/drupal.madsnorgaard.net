@@ -103,7 +103,7 @@ services:
     container_name: madsnorgaard_redis
     volumes:
       - ./data/redis:/data
-    command: ["redis-server"]
+    command: ["redis-server", "--maxmemory", "512mb", "--maxmemory-policy", "volatile-lfu"]
     networks:
       - internal
     healthcheck:
