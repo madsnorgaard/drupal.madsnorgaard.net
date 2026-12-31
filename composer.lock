@@ -3096,17 +3096,17 @@
         },
         {
             "name": "drupal/mcp_server",
-            "version": "2.0.0-beta9",
+            "version": "2.0.0-beta10",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/mcp_server.git",
-                "reference": "2.0.0-beta9"
+                "reference": "2.0.0-beta10"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/mcp_server-2.0.0-beta9.zip",
-                "reference": "2.0.0-beta9",
-                "shasum": "aeeac1cd36288a8739f84f5139d0716ef8ad3dc6"
+                "url": "https://ftp.drupal.org/files/projects/mcp_server-2.0.0-beta10.zip",
+                "reference": "2.0.0-beta10",
+                "shasum": "b59474d6320ba63155fd4e52ed582e36c8a07f5c"
             },
             "require": {
                 "drupal/core": "^11.3 || ^12",
@@ -3129,8 +3129,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.0.0-beta9",
-                    "datestamp": "1797630354",
+                    "version": "2.0.0-beta10",
+                    "datestamp": "1798275769",
                     "security-coverage": {
                         "status": "not-covered",
                         "message": "Beta releases are not covered by Drupal security advisories."
@@ -12566,7 +12566,6 @@
     "stability-flags": {
         "drupal/ai": 15,
         "drupal/ai_provider_ollama": 5,
-        "drupal/mcp_server": 10,
         "drupal/mcp_server_tool_bridge": 10,
         "drupal/redis": 20,
         "drupal/search_api_solr_dense_vector": 15,
